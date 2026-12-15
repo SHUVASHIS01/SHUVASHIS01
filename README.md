@@ -9,6 +9,7 @@
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=SHUVASHIS01&color=00d4ff&style=flat-square&label=Profile+Views)](https://github.com/SHUVASHIS01)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00d4ff?style=flat-square&logo=vercel&logoColor=000)](https://shuvashis-basak-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shuvashis-basak-177425247/)
 [![Hashnode](https://img.shields.io/badge/Blog-2962FF?style=flat-square&logo=hashnode&logoColor=white)](https://hashnode.com/@SHUVASHIS01)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:basakshuvashis@gmail.com)
@@ -69,6 +70,10 @@ const shuvashis = {
 
 | Project | Stack | Links |
 |---|---|---|
+| 🎲 **Ludo Web** — Multiplayer Board Game | `JavaScript` `Web` | [![Live](https://img.shields.io/badge/Live-00d4ff?style=flat-square)](https://ludo-web-ten.vercel.app) |
+| 🧰 **QuickKit** — Web Utility Toolkit | `Next.js 16` `React 19` `TypeScript` `Tailwind v4` | [![Live](https://img.shields.io/badge/Live-00d4ff?style=flat-square)](https://quick-kit-chi.vercel.app) [![Repo](https://img.shields.io/badge/Repo-333?style=flat-square&logo=github)](https://github.com/SHUVASHIS01/QuickKit) |
+| 🌐 **Portfolio** — Personal Developer Portfolio | `Next.js 16` `React 19` `TypeScript` `Tailwind v4` | [![Live](https://img.shields.io/badge/Live-00d4ff?style=flat-square)](https://shuvashis-basak-portfolio.vercel.app) [![Repo](https://img.shields.io/badge/Repo-333?style=flat-square&logo=github)](https://github.com/SHUVASHIS01/Portfolio_SW) |
+| 🥽 **TechDojo VR Scene** — Interactive 3D/VR | `Three.js` `TypeScript` | [![Live](https://img.shields.io/badge/Live-00d4ff?style=flat-square)](https://techdojo-vr-scene.vercel.app) [![Repo](https://img.shields.io/badge/Repo-333?style=flat-square&logo=github)](https://github.com/SHUVASHIS01/techdojo-vr-scene) |
 | 🏥 **MediQueue** — Tutor Booking System | `Node.js` `React` `MongoDB` `JWT` | [![Live](https://img.shields.io/badge/Live-00d4ff?style=flat-square)](https://medi-queue-tutor-booking-system-cli.vercel.app) [![Repo](https://img.shields.io/badge/Repo-333?style=flat-square&logo=github)](https://github.com/SHUVASHIS01/-MediQueue-Tutor-Booking-System_client) |
 | 💼 **JobPortal** — Smart Recruitment Platform | `React 19` `Node.js` `Chart.js` `Nodemailer` | [![Live](https://img.shields.io/badge/Live-00d4ff?style=flat-square)](https://jobportal-orpin-ten.vercel.app) [![Repo](https://img.shields.io/badge/Repo-333?style=flat-square&logo=github)](https://github.com/SHUVASHIS01/CSE471_Project) |
 | 🎨 **DeveloperLook** — Agency Site Recreation | `React 19` `GSAP` `Framer Motion` `Tailwind v4` | [![Live](https://img.shields.io/badge/Live-00d4ff?style=flat-square)](https://developerlookfrontendproject.netlify.app) [![Repo](https://img.shields.io/badge/Repo-333?style=flat-square&logo=github)](https://github.com/SHUVASHIS01/Frontend-for-DeveloperLook) |
@@ -80,7 +85,7 @@ const shuvashis = {
 
 </div>
 
-> 📌 See all **13+ projects** in [my repositories →](https://github.com/SHUVASHIS01?tab=repositories)
+> 📌 See all **25+ projects** in [my repositories →](https://github.com/SHUVASHIS01?tab=repositories)
 
 ---
 
@@ -136,6 +141,7 @@ const shuvashis = {
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00d4ff?style=for-the-badge&logo=vercel&logoColor=000)](https://shuvashis-basak-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shuvashis-basak-177425247/)
 [![Email](https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basakshuvashis@gmail.com)
 [![Hashnode](https://img.shields.io/badge/Blog-Read%20Articles-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://hashnode.com/@SHUVASHIS01)
